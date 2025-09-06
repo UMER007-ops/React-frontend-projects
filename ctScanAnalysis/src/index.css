@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.blur-text {
+    filter: blur(1.8px); /* Adjust the px value to control the blur amount */
+  }
+  
